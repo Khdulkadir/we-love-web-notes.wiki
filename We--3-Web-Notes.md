@@ -1,10 +1,9 @@
 Tim Borst:
 
-Tim Borst:
-
 Concentreer je op de inhoud en activiteiten waar je echt van geniet.
 Probeer altijd een uurtarief te onderhandelen in plaats van vaste prijzen.
 Maak duidelijke afspraken over de content die op de webpagina wordt geplaatst.
+
 Ischa Gast (Schiphol):
 
 Zorg ervoor dat internettoegang voor iedereen mogelijk is en houd rekening met de verschillende tijdelijke beperkingen die mensen kunnen ervaren, zoals omgevingsgeluid, zonlicht of multitasking.
