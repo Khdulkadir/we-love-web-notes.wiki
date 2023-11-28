@@ -1,6 +1,3 @@
-Grid;
-Eindgebruiker belangrijker dan opdrachtgever;
-
 # Feedbackonderdeel 1: Grid
 
 Ik heb tijdens de assessment als eerst feedback te horen gekregen dat ik naast flex ook moet leren met grid te werken. Ik heb grid succesvol kunnen toepassen tijdens het herschrijven van de code van de opdracht voor de OBA Overzichtspagina.
