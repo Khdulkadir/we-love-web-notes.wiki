@@ -5,12 +5,12 @@ Eindgebruiker belangrijker dan opdrachtgever;
 
 Ik heb tijdens de assessment als eerst feedback te horen gekregen dat ik naast flex ook moet leren met grid te werken. Ik heb grid succesvol kunnen toepassen tijdens het herschrijven van de code van de opdracht voor de OBA Overzichtspagina.
 
-```section.accounts {
+`section.accounts {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   grid-template-rows: repeat(2, 1fr);
   grid-column-gap: 15px;
-  grid-row-gap: 15px;```
+  grid-row-gap: 15px;`
 
 # Feedbackonderdeel 2: Eindgebruiker belangrijker dan wens opdrachtgever
 
