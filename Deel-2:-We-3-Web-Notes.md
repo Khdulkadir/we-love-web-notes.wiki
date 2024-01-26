@@ -1,106 +1,25 @@
 # Jolijn van der Kolk
-NL Design System
-Wat is een Design System?
-Design kit voor UX-ontwerpers
-Componentenbibliotheek voor ontwikkelaars
-Richtlijnen teksten en microcopy
-Gedeelde inzichten uit gebruiksonderzoeken
-Voorbeelden:
-Zie: https://sonamalearning.design/.
-Zie: https://lion-web.netlify.net/
-Zie: https://nldesignsystem.nl/
-Wat is NL Design System?
-Een community van 600+ leden
-Samenwerking tussen overheidsorganisaties
-Gedeelde ambitie om niet telkens het wiel opnieuw uit te vinden.
-Kernteam
-Estafette model
-Help wanted -> Community -> Candidate -> Hall of Fame
-Voorbeeld: Iemand maakt wat, wordt eventueel aangepast, wordt getest, iemand verbeterd iets, wordt overal toegepast.
-Voorbeeld: https://denhaag.nl/ -> Volledig gemaakt met herbruikbare componenten.
-Waar we rekening mee houden:
-Elke organisatie heeft een eigen huisstijl
-Elke organisatie laat eigen digitale producten maken
-Open source voor iedereen te gebruiken, componenten en documentatie
-Architectuur (Onze tech-stack)
-CSS componenten met voorspelbare namen
-Design Tokens in JSON (Design keuzes worden variabelen, als de property iets zegt over design keuze wordt het een design token.)
-Design Tokens werken in Figma, Custom properties voorspelbare namen geven, volgens bestaande conventies
-Webcomponenten waar mogelijk
-Framework componenten waar handig
-Documentatie in Markdown
-Storybooks met visuele regressie tests (Denk aan padding, werk met pull requests!)
-CSS met BEM
-Voorbeelden: Utrecht-alert, Utrecht-heading-2, Utrecht-paragraph
-Samenwerken: Vendor prefix voor class name -> voorbedachte class namen om ervoor te zorgen dat je altijd nog componenten kan toevoegen met duidelijke namen
-Kies namen uit bestaande webstandaarden
-Met conventies voor logische namen werk je makkelijker aan dezelfde componenten.
-Design Tokens verdieping
-Configuratie met design tokens (Kan met alleen het aanpassen van de custom properties verschillende huisstijlen toepassen)
-Verschillende thema's testen met dezelfde componenten.
-Design tokens in lagen
-Huisstijl tokens (Brand tokens)
-Kleurenpalet
-Lettertypes
-Tekst opmaak
-Algemene tokens (Common tokens)
-Kleuren (Bijv. Invalid color is altijd bepaalde rood.)
-Kleuren voor interactie
-Kleuren voor feedback
-Kopteksten fonts
-Maten knoppen (Grotere knoppen i.v.m. invalide.)
-Focus kleur!
-Component tokens
-In plaats van background color: #FFFFFF -> .invalid.border-color
-#FA5757 -> Color.red.500 -> feedback.invalid.color -> textbox.invalid.border-color
-Denk aan: achtergrondkleur van een button, border kleur van een textbox, tekstkleur van een card
-Tokens zetten we in JSON
-JSON kan overal gebruikt worden (Figma, CSS, enz.)
-Nu in Style Dictionary -> Wordt nieuwe manier ontwikkeld
-Voorbeeld: Figma -> GitHub -> Style Dictionary (designer past iets aan in Figma, dat gaat naar GitHub, wat in JSON de Style Dictionary aanpast)
-Design tokens als API!
-Properietary uitgesloten met EUPL licentie (Je mag alles bekijken, niet alles gebruiken)
-Webcompontens
-Super handig, complexe componenten hergebruiken
-Webstandaard in ontwikkeling
-Toegankelijke componenten, na gebruikersonderzoek bijv. alleen component aanpassen, niet complexe HTML.
-Toegankelijkheid
-Testing Library
-Accessibility tree testing met @Testing-library/jest-dom
-Forced colors mode -> CSS system colours -> testen in storybooks
-Lokalisatie -> Google translate -> Logical CSS properties (Left to right/Right to left) (Geen left/right/top/bottom)
 
-[10:55] Rutger Kock
-Dit is geode bewijstlast omdat de We <3 Web bijgewoont heb, en daar aantekeningen bij het gehouden, ik heb voor mijzelf duidelijk opgeschreven wat ik wil onthouden, en bepaalde tips om een keer naar terug te kijken. Verder ben ik bij een extra workshop geweest, en heb ik met Sanne gekeken naar nieuwe toevoegingen aan CSS.
+NL Design System is een samenwerking tussen overheidsorganisaties en een community van 600+ leden met als doel herbruikbare design en ontwikkelingsresources te delen. Het systeem omvat een design kit, componentenbibliotheek, richtlijnen en inzichten uit gebruikersonderzoeken. Voorbeelden zijn te vinden op https://sonamalearning.design/, https://lion-web.netlify.net/, en https://nldesignsystem.nl/.
+
+Het kernteam hanteert het Estafette model, waarbij de community bijdraagt en verbeteringen leiden tot Hall of Fame-erkenning. Het systeem is open source en houdt rekening met verschillende huisstijlen en digitale producten. De architectuur omvat CSS-componenten, design tokens in JSON, webcomponenten, framework componenten, en documentatie in Markdown met visuele regressie tests. Voorbeelden van componenten zijn Utrecht-alert en Utrecht-paragraph.
+
+Design tokens worden gebruikt voor configuratie, met lagen voor huisstijl, algemene, en component tokens. Deze worden in JSON geplaatst, momenteel in Style Dictionary. Design tokens fungeren als API en zijn beschikbaar onder de EUPL-licentie. Webcomponenten worden ingezet voor hergebruik, en het systeem volgt webstandaarden in ontwikkeling. Toegankelijkheid wordt benadrukt, met testing library, accessibility tree testing, en forced colors mode. Lokalisatie omvat logical CSS properties voor links naar rechts en rechts naar links.
 
 # Fenna de Wilde
 
-Accessibility Design & Development
-Fenna is een oud CMD student en nu al 4,5 jaar werkzaam als creative front-end developer.
 
-Ze heeft eerst een aantal projecten laten zien waar ze de afgelopen periodes aan gewerkt heeft. Nu is de bezig met een project voor Phantom en vertelde haar ervaring over Accessibility in het frontend vak.
+Fenna, een oud CMD-student en al 4,5 jaar actief als creative front-end developer, deelde recent haar ervaring met Accessibility Design & Development, met de focus op haar werk voor Phantom.
 
-Accessibility voor Phantom
-Veel mensen houden bij het bouwen van de website geen rekening met alle gebruikers, terwijl de website wel toegankelijk moet kunnen zijn voor iedereen.
+Bij het bouwen van websites benadrukte ze het belang van toegankelijkheid voor alle gebruikers. Enkele codevoorbeelden en overwegingen zijn:
 
-Belangrijke voorbeelden waar rekening mee kan worden gehouden met wat code voorbeelden:
+Focus state voor toetsenbordgebruikers: Voeg een :focus-visible state toe bij een :hover-state.
+ARIA (Accessible Rich Internet Applications): Belangrijke attributen zoals aria-label, aria-controls, aria-expanded, en aria-live.
+Toegankelijke carrousels: Test kleurcontrast met een WAI-test, let op lettergroottes en lijnlengtes.
+Alt-tekst voor afbeeldingen: Essentieel voor begrijpelijke content.
+Verder benadrukte ze:
 
-Focus state voor keyboard gebruikers:
-Bij een :hover-state gelijk een :focus-visible state toevoegen.
-ARIA (Accessible Rich Internet Applications):
-aria-label
-aria-controls
-aria-expanded
-aria-live
-Toegankelijke carousels
-Kleurcontract
-Te controleren met een WAI test
-Lettergrotes
-Lijnlengtes
-Alt-text voor afbeeldingen
-Wat je nog meer kunt doen:
-
-Skip to content button
-Zelf een screenreader gebruiken
-Alle autoplay videos/carousels meoten gepauzeerd kunnen worden
-prefers-reduced-motion
+Het implementeren van een "Skip to content" knop.
+Actief gebruik maken van een screenreader.
+Autoplay video's/carrousels moeten pauzeerbaar zijn.
+Overweging van prefers-reduced-motion om gebruikers met gevoeligheid voor beweging tegemoet te komen.
