@@ -4,4 +4,6 @@
 * Lowercase
 * Uppercase
 * Substring
+* Template Strings
+* Contentation
 
