@@ -6,4 +6,5 @@
 * Substring
 * Template Strings
 * Contentation
+* Replace
 
