@@ -1,6 +1,7 @@
 ## Mathias Ott
 
 -Design tools lopen achter op CSS
+
 -Nieuwe kleurtechnieken
 
 ## Kevin Powell
