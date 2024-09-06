@@ -10,4 +10,4 @@
 
 * Hoe haal ik data van Directus op met Sveltekit?
 
-* Hoe kan ik jaar 1 studenten helpen dmv proximal zone?
+* Hoe kan ik jaar 1 studenten helpen dmv zone of proximal development?
