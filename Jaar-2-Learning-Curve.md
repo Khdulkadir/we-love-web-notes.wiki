@@ -12,6 +12,8 @@
 
 * Hoe kan ik jaar 1 studenten helpen dmv zone of proximal development?
 
+## Sprint 1 | Week 2
+
 * Hoe kan ik clientside javascript inladen op sveltekit?
 
 -Dmv OnMount en static files inladen
