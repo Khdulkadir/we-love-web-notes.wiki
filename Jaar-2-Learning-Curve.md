@@ -11,3 +11,8 @@
 * Hoe haal ik data van Directus op met Sveltekit?
 
 * Hoe kan ik jaar 1 studenten helpen dmv zone of proximal development?
+
+* Hoe kan ik clientside javascript inladen op sveltekit?
+
+-Dmv OnMount en static files inladen
+
